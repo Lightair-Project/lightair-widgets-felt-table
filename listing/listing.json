@@ -1,0 +1,6 @@
+{
+ "description": "A card-table set for card and deck-building streams: alerts dealt as playing cards, chat, recent hands, a points prediction, a deck record card, a chip-stack goal, a flip-card countdown, a ticker and socials on stitched green felt.",
+ "links": {
+  "source": "https://github.com/Lightair-Project/lightair-widgets-felt-table"
+ }
+}
