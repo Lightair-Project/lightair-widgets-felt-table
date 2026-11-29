@@ -1,0 +1,93 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "The pot: followers",
+  "group": "Goal"
+ },
+ "counts": {
+  "type": "dropdown",
+  "label": "Counts",
+  "value": "follow",
+  "options": {
+   "follow": "Follows",
+   "sub": "Subs",
+   "paid": "Donations (money)",
+   "cheer": "Cheers (bits)"
+  },
+  "group": "Goal"
+ },
+ "target": {
+  "type": "number",
+  "label": "Target",
+  "value": 200,
+  "min": 1,
+  "group": "Goal"
+ },
+ "startAt": {
+  "type": "number",
+  "label": "Already have",
+  "value": 0,
+  "min": 0,
+  "group": "Goal"
+ },
+ "countTests": {
+  "type": "checkbox",
+  "label": "Count test events",
+  "value": false,
+  "group": "Goal"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Start counting again",
+  "value": "",
+  "group": "Goal"
+ },
+ "feltColor": {
+  "type": "colorpicker",
+  "label": "Felt colour",
+  "value": "#1f5a3d",
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Gold accent",
+  "value": "#d9b45a",
+  "group": "Look"
+ },
+ "cardBack": {
+  "type": "dropdown",
+  "label": "Card back",
+  "value": "lattice",
+  "options": {
+   "lattice": "Lattice",
+   "diamonds": "Diamonds",
+   "stripes": "Stripes"
+  },
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
